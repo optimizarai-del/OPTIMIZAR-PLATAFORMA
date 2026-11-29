@@ -504,7 +504,17 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 - [2026-07-19] **ALERTA TIMING CRÍTICA (8 días):** el vencimiento RG ARCA 5851/2026 (27/07/2026) está a **8 días**. Con 195 leads en Contactos (≥165 con email válido), urgencia máxima para activar `OUTREACH_ENABLED=true`. Warm-up express de 2 días + envío escalonado es la única ventana viable restante.
 
 ## Última corrida
-**Fecha:** 2026-11-21 | **Corrida:** 162 | **Modo:** BORRADOR (sin envíos reales)
+**Fecha:** 2026-11-29 | **Corrida:** 170 | **Modo:** BORRADOR (sin envíos reales)
+**Segmento:** Estudios contables — **Paraná, Entre Ríos — 4ª wave (par04)**
+**Cupo usado:** 5 leads | **Emails:** 5/5 (100%) | **Sin email:** 0/5
+**Leads cargados a Contactos:** 5 (5/5 × HTTP 200 ✅, IDs par04-20261129-001 a 005)
+**Leads:** Vincent Valentina (mat.6268, Gmail+1998 ⭐⭐⭐), Schreiner Fischer Evelyn Solan (mat.6277, Gmail+apellidos alemanes ⭐⭐⭐), Trocello Monica Silvina (mat.6282, Gmail+2 ⭐⭐), Quindt Merayo Juana (mat.6287, Gmail apellido.nombre ⭐⭐⭐), Herrera Mariela Belen (mat.6289, Gmail triple bloque ⭐⭐)
+**Fuente:** CPCEER padrón API (padron.cpceer.org.ar — 3.675 registros). Leads identificados en corrida par03 (2026-11-28).
+**Trigger:** Q4 último domingo noviembre 2026 — diciembre a 32 días, cierre ejercicio 2026, vencimientos ARCA diciembre.
+**Próximas (par05):** Continuar pool Paraná mat > 6289 con área 3434/3435 y Gmail Activo. ~26 leads disponibles.
+
+## Corrida anterior (par03 — 2026-11-28)
+**Fecha:** 2026-11-28 | **Corrida:** 169 | **Modo:** BORRADOR (sin envíos reales)
 **Segmento:** Estudios contables — **Concordia, Entre Ríos — 6ª wave (con06)**
 **Cupo usado:** 5 leads | **Emails:** 5/5 (100%) | **Sin email:** 0/5
 **Leads cargados a Contactos:** 5 (5/5 × HTTP 200 ✅, IDs con06-01 a 05)
