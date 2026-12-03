@@ -508,6 +508,26 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 - [2026-07-19] **ALERTA TIMING CRÍTICA (8 días):** el vencimiento RG ARCA 5851/2026 (27/07/2026) está a **8 días**. Con 195 leads en Contactos (≥165 con email válido), urgencia máxima para activar `OUTREACH_ENABLED=true`. Warm-up express de 2 días + envío escalonado es la única ventana viable restante.
 
 ## Última corrida
+**Fecha:** 2026-12-03 | **Corrida:** 173 | **Modo:** BORRADOR (sin envíos reales)
+**Segmento:** Estudios contables — **Paraná, Entre Ríos — 8ª wave (par08)**
+**Cupo usado:** 5 leads | **Emails:** 5/5 (100%) | **Sin email:** 0/5
+**Leads cargados a Contactos:** 5 (5/5 × HTTP 200 ✅, IDs par08-20261203-001 a 005)
+**Leads:** Bisay Plassy Luciano (mat.14522, Outlook apellido_compuesto_completo ⭐⭐), Longo Guido Augusto (mat.5854, Outlook nombre+iniciales ⭐⭐, perito judicial 4 fueros), Giovannini Sara Yasmin (mat.5879, Gmail segundo_nombre+apellido+15 ⭐⭐, perita judicial 4 fueros), Bertolin Fernando Manuel (mat.5944, Gmail nombre.apellido.arg ⭐⭐, perito 3 fueros), Molina María de los Ángeles (mat.5563, Gmail contable+c+41 ⭐⭐, perita contencioso)
+**Fuente:** PDF oficial CPCEER peritos judiciales MUI Paraná 2026 (públicos). API padrón bloqueada en cloud (ENOTFOUND).
+**Trigger:** Q4 2026: 28 días al cierre ejercicio 2026, vencimientos ARCA diciembre.
+**Descartados:** Bettini mat.5626 (ya prospectada oct-07), Dittler mat.5582 (Sauce Montrull, no Paraná ciudad), Haffner mat.5542 (Crespo, no Paraná ciudad).
+**~755 leads en Contactos.**
+**Próximas (par09):** Continuar PDF peritos MUI Paraná 2026 — reserva 15+ CPNs en mat.5570-5600 y mat.6000-6150 sin prospectar.
+
+## Corrida anterior (par07 — 2026-12-02)
+**Fecha:** 2026-12-02 | **Corrida:** 172 | **Modo:** BORRADOR (sin envíos reales)
+**Segmento:** Estudios contables — **Paraná, Entre Ríos — 7ª wave (par07)**
+**Cupo usado:** 5 leads | **Emails:** 5/5 (100%) | **Sin email:** 0/5
+**Leads cargados a Contactos:** 5 (5/5 × HTTP 200 ✅, IDs par07-20261202-001 a 005)
+**Leads:** Suárez Jesús A. (mat.14090, suarez.a.jesus@gmail.com ⭐⭐), Irigoitia Romero Álvaro (mat.14093, alvaro.irigoitia@gmail.com ⭐⭐), Saluzzo Sheila Belén (mat.14100, sheilabelensaluzzo@gmail.com ⭐⭐), Quintana Evelyn (mat.14101, evelyn.quintana098@gmail.com ⭐⭐), Kranevitter Cecilia (mat.14102, kranevittercecilia@hotmail.com ⭐⭐)
+**~750 leads en Contactos.**
+
+## Corrida anterior (par04 — 2026-11-29)
 **Fecha:** 2026-11-29 | **Corrida:** 170 | **Modo:** BORRADOR (sin envíos reales)
 **Segmento:** Estudios contables — **Paraná, Entre Ríos — 4ª wave (par04)**
 **Cupo usado:** 5 leads | **Emails:** 5/5 (100%) | **Sin email:** 0/5
