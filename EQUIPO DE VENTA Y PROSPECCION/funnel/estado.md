@@ -512,16 +512,37 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 - [2026-07-19] **ALERTA TIMING CRÍTICA (8 días):** el vencimiento RG ARCA 5851/2026 (27/07/2026) está a **8 días**. Con 195 leads en Contactos (≥165 con email válido), urgencia máxima para activar `OUTREACH_ENABLED=true`. Warm-up express de 2 días + envío escalonado es la única ventana viable restante.
 
 ## Última corrida
+**Fecha:** 2026-12-07 | **Corrida:** 177 | **Modo:** BORRADOR (sin envíos reales)
+**Segmento:** Estudios contables — **Villaguay, Entre Ríos — 4ª wave (vil04)**
+**Cupo usado:** 5 leads | **Emails:** 1/5 (20%) | **Sin email:** 4/5 (80%)
+**Leads cargados a Contactos:** 5 (5/5 × HTTP 200 ✅, IDs vil04-20261207-001 a 005)
+**Leads:** Devetter Monica (mat.1678, Gmail nombre propio ⭐, deferred vil03), Hallam Hugo (sin email, TeleXplorer), Thamm Alfredo Ceferino (sin email, TeleXplorer ⚠️ POSIBLE DUPLICADO vil01-mat.1823), González Dolores Mercedes (sin email, TeleXplorer ⚠️ POSIBLE DUPLICADO vil01-mat.1709), Badano Marta Graciela (sin email, Vocal Suplente CPCEER).
+**Fuente:** TeleXplorer + boletín CPCEER (padrón padron.cpceer.org.ar bloqueado hoy — redirige a /login/).
+**Trigger:** Q4 2026: 24 días al cierre ejercicio 2026, vencimientos ARCA diciembre.
+**Descartados:** Ninguno La Pampa. Thamm/González cargados pese a posible duplicado (external_id diferente; CRM acepta idempotencia por ID, no por nombre).
+**~765 leads en Contactos (estimado).**
+**Próximas (vil05 / pivot):** Si padrón CPCEER se recupera → continuar Villaguay mat.3486+. Si sigue bloqueado → PIVOT a Concordia, Entre Ríos (mercado virgen, ~200k hab, delegación CPCEER activa).
+
+## Corrida anterior (vil03 — 2026-12-06)
+**Fecha:** 2026-12-06 | **Corrida:** 176 | **Modo:** BORRADOR (sin envíos reales)
+**Segmento:** Estudios contables — **Villaguay, Entre Ríos — 3ª wave (vil03)**
+**Cupo usado:** 5 leads | **Emails:** 5/5 (100%) | **Sin email:** 0/5
+**Leads cargados a Contactos:** 5 (5/5 × HTTP 200 ✅, IDs vil03-20261206-001 a 005)
+**Leads:** Clark Leandra María (mat.1937, Gmail nombre.apellido ⭐⭐), Gamarnik Silvina Andrea (mat.2205, Gmail migración Yahoo→Gmail ⭐⭐), Baldoni María Alejandra (mat.2334, Gmail inicial M + cotidiano ⭐⭐), Beltrame Silvia Elena (mat.2642, Gmail apellido+nombre+inicial E ⭐⭐), Cañas Laura Andrea (mat.3486, Gmail prefijo CRA profesional ⭐⭐).
+**~760 leads en Contactos.**
+
+## Corrida anterior (vil02 — 2026-12-05)
 **Fecha:** 2026-12-05 | **Corrida:** 175 | **Modo:** BORRADOR (sin envíos reales)
 **Segmento:** Estudios contables — **Villaguay, Entre Ríos — 2ª wave (vil02)**
 **Cupo usado:** 5 leads | **Emails:** 5/5 (100%) | **Sin email:** 0/5
 **Leads cargados a Contactos:** 5 (5/5 × HTTP 200 ✅, IDs vil02-20261205-001 a 005)
-**Leads:** Greca Cesar Manuel (mat.1093, Hotmail apellido+nombre ⭐⭐), Devetter Mercedes Del C. (mat.1327, Gmail apodo Miky ⭐⭐), Bidart Silvia Maria Luisa (mat.1610, Gmail nombre+apellido+2014 ⭐⭐), Bouvet Hugo Leonel (mat.1680, Gmail 2do nombre Leonel ⭐⭐), Kuttel Jorge Osvaldo (mat.1704, Gmail apellido condensado Kutt ⭐⭐)
-**Fuente:** CPCEER padrón API (padron.cpceer.org.ar — operativa en cloud hoy, 3.675 registros). Pool pre-identificado en corrida 174.
-**Trigger:** Q4 2026: 26 días al cierre ejercicio 2026, vencimientos ARCA diciembre.
-**Descartados:** DEVETTER Monica mat.1678 (espaciar respecto mat.1327). Sin descarte La Pampa.
-**~760 leads en Contactos.**
-**Próximas (vil03):** DEVETTER Monica mat.1678 (devettermonica@gmail.com) + CLARK Leandra mat.1937 (clark.leandra@gmail.com) ⭐⭐, GAMARNIK Silvina mat.2205 (silvinagamarnik@gmail.com) ⭐⭐, BELTRAME Silvia mat.2642 (beltramesilviae@gmail.com) ⭐⭐, CAÑAS Laura mat.3486 (cracanias@gmail.com) ⭐⭐.
+**Leads:** Greca Cesar Manuel (mat.1093, Hotmail apellido+nombre ⭐⭐), Devetter Mercedes Del C. (mat.1327, Gmail apodo Miky ⭐⭐), Bidart Silvia Maria Luisa (mat.1610, Gmail nombre+apellido+2014 ⭐⭐), Bouvet Hugo Leonel (mat.1680, Gmail 2do nombre Leonel ⭐⭐), Kuttel Jorge Osvaldo (mat.1704, Gmail apellido condensado Kutt ⭐⭐).
+**~755 leads en Contactos.**
+
+## Gotchas descubiertos (continuación — 2026-12-07)
+- [2026-12-07] **padrón CPCEER bloqueado (login requerido).** padron.cpceer.org.ar redirigió a /login/ en esta corrida. El pipeline de matrícula secuencial (fuente principal para vil01-vil03 con 100% tasa de email) está temporalmente bloqueado. Opciones para próximas corridas: TeleXplorer, Google Maps "contador público Villaguay", LinkedIn, boletines CPCEER PDF, contactar delegación directamente.
+- [2026-12-07] **Posible duplicado vil04 ↔ vil01:** TeleXplorer devolvió "Alfredo Ceferino Thamm (Rivadavia 463)" y "Dolores Mercedes González (San Martín 1518)" — coinciden exactamente con nombres de corrida 174 (vil01): "Thamm Alfredo Ceferino mat.1823" y "González Dolores Mercedes mat.1709". El padrón los tenía con email (Gmail branded). Los external_ids son distintos (vil04-004/005 vs vil01-003/005), por lo que el CRM los registró como contactos separados. Si se recupera el padrón, unificar estos registros con el email correcto.
+- [2026-12-07] **Villaguay agotamiento inminente.** Con 4 waves completadas (20 leads en 4 días), el pool de Villaguay se acerca al límite (50-100 CPNs activos estimados). Pivot recomendado: **Concordia, Entre Ríos** (200k hab, mercado virgen, delegación CPCEER activa) o **Gualeguaychú** (90k hab).
 
 ## Corrida anterior (vil01 — 2026-12-04)
 **Fecha:** 2026-12-04 | **Corrida:** 174 | **Modo:** BORRADOR (sin envíos reales)
