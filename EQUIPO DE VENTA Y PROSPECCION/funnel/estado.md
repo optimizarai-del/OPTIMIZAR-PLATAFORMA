@@ -514,16 +514,24 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 - [2026-07-19] **ALERTA TIMING CRÍTICA (8 días):** el vencimiento RG ARCA 5851/2026 (27/07/2026) está a **8 días**. Con 195 leads en Contactos (≥165 con email válido), urgencia máxima para activar `OUTREACH_ENABLED=true`. Warm-up express de 2 días + envío escalonado es la única ventana viable restante.
 
 ## Última corrida
-**Fecha:** 2026-12-07 | **Corrida:** 177 | **Modo:** BORRADOR (sin envíos reales)
-**Segmento:** Estudios contables — **Villaguay, Entre Ríos — 4ª wave (vil04)**
-**Cupo usado:** 5 leads | **Emails:** 1/5 (20%) | **Sin email:** 4/5 (80%)
-**Leads cargados a Contactos:** 5 (5/5 × HTTP 200 ✅, IDs vil04-20261207-001 a 005)
-**Leads:** Devetter Monica (mat.1678, Gmail nombre propio ⭐, deferred vil03), Hallam Hugo (sin email, TeleXplorer), Thamm Alfredo Ceferino (sin email, TeleXplorer ⚠️ POSIBLE DUPLICADO vil01-mat.1823), González Dolores Mercedes (sin email, TeleXplorer ⚠️ POSIBLE DUPLICADO vil01-mat.1709), Badano Marta Graciela (sin email, Vocal Suplente CPCEER).
-**Fuente:** TeleXplorer + boletín CPCEER (padrón padron.cpceer.org.ar bloqueado hoy — redirige a /login/).
-**Trigger:** Q4 2026: 24 días al cierre ejercicio 2026, vencimientos ARCA diciembre.
-**Descartados:** Ninguno La Pampa. Thamm/González cargados pese a posible duplicado (external_id diferente; CRM acepta idempotencia por ID, no por nombre).
-**~765 leads en Contactos (estimado).**
-**Próximas (vil05 / pivot):** Si padrón CPCEER se recupera → continuar Villaguay mat.3486+. Si sigue bloqueado → PIVOT a Concordia, Entre Ríos (mercado virgen, ~200k hab, delegación CPCEER activa).
+**Fecha:** 2026-12-09 | **Corrida:** 179 | **Modo:** BORRADOR (sin envíos reales)
+**Segmento:** Estudios contables — **Concepción del Uruguay, Entre Ríos — 1ª wave (cdu01) — plaza inaugural**
+**Cupo usado:** 5 leads | **Emails:** 4/5 (80%) | **Sin email:** 1/5 (20%)
+**Leads cargados a Contactos:** 5 (5/5 × HTTP 200 ✅, IDs cdu01-20261209-001 a 005)
+**Leads:** Paula N. Pintos / Gestionar (paula.n.pintos@gmail.com ⭐), Manuel Jramoy / Estudio Jramoy (estudiojramoy@gmail.com ⭐⭐), Andres Jorge Pascal / Estudio Pascal (estudiocontablepascal@gmail.com ⭐⭐, sitio web propio), Hugo Francou / Estudio Francou (estudiofrancou@arnet.com.ar ⭐, Arnet = trayectoria madura), María Magdalena Buffa (sin email, Bv. Constituyentes 314, candidata futura CPCEER CdU).
+**Fuente:** Páginas Amarillas + TeleXplorer + miguiaargentina.com.ar + D&B.
+**Trigger:** Q4 2026: 22 días al cierre ejercicio 2026, vencimientos ARCA diciembre, balances anuales.
+**Descartados:** Ninguno La Pampa (exclusión dura no aplica: todos son CdU, ER). Horn (lphorn@horn-ramos.arnetviz.com.ar) descartado por dominio sospechoso.
+**~775 leads en Contactos (estimado).**
+**Próximas (cdu02+):** Concepción del Uruguay pool activo: Tourfini C. Mauricio (Alberdi 894), Nadia Vanina Telis (Galarza 658), Estudio Satto y Asoc., Moreno-Azcurrain (CPN Nacionales), Delorenzi Jorge L., Gonella Miguel A. & Norma. TeleXplorer pág 2 (9 registros). Email Buffa via delegacion_uruguay@cpceer.org.ar.
+
+## Corrida anterior (vil05 — 2026-12-08)
+**Fecha:** 2026-12-08 | **Corrida:** 178 | **Segmento:** Villaguay, ER — 5ª wave (vil05) | **Emails:** 4/5
+**Leads:** García Portilla (portilla.garcia@gmail.com ⭐⭐), CPN Eugenia García (cpneugenia@gmail.com ⭐⭐⭐), Buthay Belén (buthaybel@gmail.com ⭐⭐), Juan Esteban Bouvet (juanestebanbouvet@gmail.com ⭐⭐), Eugenia Milagros Vega (sin email, Gen Z primer año CPN). IDs: vil05-20261208-001 a 005.
+
+## Corrida anterior (vil04 — 2026-12-07)
+**Fecha:** 2026-12-07 | **Corrida:** 177 | **Segmento:** Villaguay, ER — 4ª wave (vil04) | **Emails:** 1/5
+**Leads:** Devetter Monica (mat.1678, Gmail nombre propio ⭐), Hallam Hugo (sin email), Thamm Alfredo Ceferino (sin email, posible dup vil01), González Dolores Mercedes (sin email, posible dup vil01), Badano Marta Graciela (sin email, Vocal Suplente CPCEER). IDs: vil04-20261207-001 a 005.
 
 ## Corrida anterior (vil03 — 2026-12-06)
 **Fecha:** 2026-12-06 | **Corrida:** 176 | **Modo:** BORRADOR (sin envíos reales)
