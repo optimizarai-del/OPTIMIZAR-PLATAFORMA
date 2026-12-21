@@ -48,6 +48,7 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 - [2026-06-13] Corrida borrador expandida a Mendoza + Tucumán (NOA). 2 emails personales verificados (Torre-Pulisich, Farina). Descubierto: Xubio lista implementadores en Mendoza con contactos directos — fuente valiosa para próximas corridas.
 
 ## Decisiones tomadas (continuación)
+- [2026-12-21] Corrida 191: **Estudios jurídicos CABA (caba01)** vía directorio abogados.com.ar (emails Cloudflare decodificados). 5/5 con email, 5/5 cargados (200). 0 duplicados. La Plata/Mar del Plata sin emails verificables. Ver reportes/2026-12-21.md.
 - [2026-12-20] Corrida 190: **Estudios jurídicos Bahía Blanca (bba01)** — cambio de fuente tras corrida 189 vacía. 5/5 con email (leído de sus webs), 5/5 cargados (200). 0 duplicados por email. Ver reportes/2026-12-20.md. Método que funcionó: WebSearch '"info@" OR "contacto@"' + WebFetch de cada web.
 - [2026-12-19] Corrida 189: SIN LEADS. Fuente Diamante dia02 no accesible (padrón CPCEER 404, PDF MUI Diamante 404); búsquedas Victoria/Nogoyá sin emails verificables. 0 cargados, nada inventado. Ver reportes/2026-12-19.md. Próxima: cambiar de fuente/rubro.
 - [2026-12-18] Corrida 188: **Diamante dia01** — 5/5 con email, 5/5 cargados (200). Dedupe por email contra todos los borradores (596 emails): 0 duplicados. Pendiente: limpiar gua03-001/003/004/005 (duplicados de cdu03).
@@ -526,11 +527,11 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 - [2026-07-19] **ALERTA TIMING CRÍTICA (8 días):** el vencimiento RG ARCA 5851/2026 (27/07/2026) está a **8 días**. Con 195 leads en Contactos (≥165 con email válido), urgencia máxima para activar `OUTREACH_ENABLED=true`. Warm-up express de 2 días + envío escalonado es la única ventana viable restante.
 
 ## Última corrida
-**Fecha:** 2026-12-18 | **Corrida:** 188 | **Modo:** BORRADOR (sin envíos reales)
-**Segmento:** Estudios contables — **Diamante, Entre Ríos — 1ª wave (dia01)** — plaza virgen, fuente padrón CPCEER
-**Cupo usado:** 5 leads | **Emails:** 5/5 (100%) | **Leads cargados a Contactos:** 5 (5/5 × HTTP 200, IDs dia01-20261218-001 a 005)
-**Leads:** Comelli (estudiocomelli@hotmail.com), Grancelli (estudiograncelli@gmail.com), Riffel y Asociados (estudiocontableriffelyasoc@gmail.com), Schulz (estudio-schulz@infoaire.com.ar), Peretti-Molina (estudioperettimolina@arnetbiz.com.ar). Dedupe por email contra todo el historial: 0 duplicados.
-**Descartados:** ninguno (La Pampa no aplica). Pool Diamante restante ~95. Próximas: dia02 / Colón / Victoria / Nogoya.
+**Fecha:** 2026-12-21 | **Corrida:** 191 | **Modo:** BORRADOR (sin envíos reales)
+**Segmento:** Estudios jurídicos CABA (caba01) vía directorio abogados.com.ar
+**Cupo usado:** 5 leads | **Emails:** 5/5 | **Cargados a Contactos:** 5/5 × HTTP 200 (caba01-001..005-20261221)
+**Leads:** Lorente & López, Fontán Balestra, De Dios & Goyena, Brons & Salas, Estudio Ymaz. Dedupe: 0 duplicados.
+**Descartados:** La Plata/Mar del Plata sin emails verificables. Ver reportes/2026-12-21.md.
 
 ## Corrida anterior (corrida 187 — gua03)
 **Fecha:** 2026-12-09 | **Corrida:** 179 | **Modo:** BORRADOR (sin envíos reales)
