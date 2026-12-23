@@ -528,6 +528,12 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 - [2026-07-19] **ALERTA TIMING CRÍTICA (8 días):** el vencimiento RG ARCA 5851/2026 (27/07/2026) está a **8 días**. Con 195 leads en Contactos (≥165 con email válido), urgencia máxima para activar `OUTREACH_ENABLED=true`. Warm-up express de 2 días + envío escalonado es la única ventana viable restante.
 
 ## Última corrida
+**Fecha:** 2026-12-23 | **Corrida:** 193 | **Modo:** BORRADOR (sin envíos reales)
+**Segmento:** Estudios jurídicos interior (Mendoza, Córdoba, Tucumán x2, Neuquén)
+**Cupo usado:** 5 leads | **Emails:** 5/5 | **Cargados a Contactos:** 5/5 × HTTP 200 (mza01-001, cba02-001, tuc01-001, tuc01-002, neu01-001, sufijo -20261223)
+**Leads:** GRB Legal, Medina - Bergallo, DPO Legal, Colombres Garmendia & Asoc., Pino-Muñoz Abogados. Dedupe: 0. Ver reportes/2026-12-23.md.
+
+## Corrida anterior (192)
 **Fecha:** 2026-12-22 | **Corrida:** 192 | **Modo:** BORRADOR (sin envíos reales)
 **Segmento:** Estudios jurídicos Rosario + Córdoba (ros01/cba01)
 **Cupo usado:** 5 leads | **Emails:** 4/5 | **Cargados a Contactos:** 5/5 × HTTP 200 (ros01-001..004, cba01-001, sufijo -20261222)
