@@ -48,6 +48,7 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 - [2026-06-13] Corrida borrador expandida a Mendoza + Tucumán (NOA). 2 emails personales verificados (Torre-Pulisich, Farina). Descubierto: Xubio lista implementadores en Mendoza con contactos directos — fuente valiosa para próximas corridas.
 
 ## Decisiones tomadas (continuación)
+- [2026-12-24] Corrida 194: jurídicos Salta Capital (sal01). Lote parcial 3/5 (poca web propia con email), 3/3 con email, 3/3 cargados (200). 0 duplicados. Ver reportes/2026-12-24.md.
 - [2026-12-22] Corrida 192: jurídicos Rosario/Córdoba (ros01/cba01), 4/5 con email, 5/5 cargados (200). Ver reportes/2026-12-22.md.
 - [2026-12-21] Corrida 191: **Estudios jurídicos CABA (caba01)** vía directorio abogados.com.ar (emails Cloudflare decodificados). 5/5 con email, 5/5 cargados (200). 0 duplicados. La Plata/Mar del Plata sin emails verificables. Ver reportes/2026-12-21.md.
 - [2026-12-20] Corrida 190: **Estudios jurídicos Bahía Blanca (bba01)** — cambio de fuente tras corrida 189 vacía. 5/5 con email (leído de sus webs), 5/5 cargados (200). 0 duplicados por email. Ver reportes/2026-12-20.md. Método que funcionó: WebSearch '"info@" OR "contacto@"' + WebFetch de cada web.
