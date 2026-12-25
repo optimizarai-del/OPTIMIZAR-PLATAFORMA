@@ -48,6 +48,7 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 - [2026-06-13] Corrida borrador expandida a Mendoza + Tucumán (NOA). 2 emails personales verificados (Torre-Pulisich, Farina). Descubierto: Xubio lista implementadores en Mendoza con contactos directos — fuente valiosa para próximas corridas.
 
 ## Decisiones tomadas (continuación)
+- [2026-12-25] Corrida 195: jurídicos Santa Fe Capital/Mar del Plata/Paraná. Lote parcial 4/5, 4/4 con email, 4/4 cargados (200). 0 duplicados. Ver reportes/2026-12-25.md.
 - [2026-12-24] Corrida 194: jurídicos Salta Capital (sal01). Lote parcial 3/5 (poca web propia con email), 3/3 con email, 3/3 cargados (200). 0 duplicados. Ver reportes/2026-12-24.md.
 - [2026-12-22] Corrida 192: jurídicos Rosario/Córdoba (ros01/cba01), 4/5 con email, 5/5 cargados (200). Ver reportes/2026-12-22.md.
 - [2026-12-21] Corrida 191: **Estudios jurídicos CABA (caba01)** vía directorio abogados.com.ar (emails Cloudflare decodificados). 5/5 con email, 5/5 cargados (200). 0 duplicados. La Plata/Mar del Plata sin emails verificables. Ver reportes/2026-12-21.md.
@@ -529,10 +530,13 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 - [2026-07-19] **ALERTA TIMING CRÍTICA (8 días):** el vencimiento RG ARCA 5851/2026 (27/07/2026) está a **8 días**. Con 195 leads en Contactos (≥165 con email válido), urgencia máxima para activar `OUTREACH_ENABLED=true`. Warm-up express de 2 días + envío escalonado es la única ventana viable restante.
 
 ## Última corrida
-**Fecha:** 2026-12-23 | **Corrida:** 193 | **Modo:** BORRADOR (sin envíos reales)
-**Segmento:** Estudios jurídicos interior (Mendoza, Córdoba, Tucumán x2, Neuquén)
-**Cupo usado:** 5 leads | **Emails:** 5/5 | **Cargados a Contactos:** 5/5 × HTTP 200 (mza01-001, cba02-001, tuc01-001, tuc01-002, neu01-001, sufijo -20261223)
-**Leads:** GRB Legal, Medina - Bergallo, DPO Legal, Colombres Garmendia & Asoc., Pino-Muñoz Abogados. Dedupe: 0. Ver reportes/2026-12-23.md.
+**Fecha:** 2026-12-25 | **Corrida:** 195 | **Modo:** BORRADOR (sin envíos reales)
+**Segmento:** Estudios jurídicos Santa Fe Capital (x2), Mar del Plata, Paraná
+**Cupo usado:** 4 leads (lote parcial) | **Emails:** 4/4 | **Cargados a Contactos:** 4/4 × HTTP 200 (sfe01-001, sfe01-002, mdp01-001, par01-001, sufijo -20261225)
+**Leads:** DKB Abogados, DGV Abogados, Moriondo Coste, ALNA Abogados. Dedupe: 0. Ver reportes/2026-12-25.md.
+
+## Corrida anterior (193)
+**Fecha:** 2026-12-23 | Estudios jurídicos interior, 5/5 cargados.
 
 ## Corrida anterior (192)
 **Fecha:** 2026-12-22 | **Corrida:** 192 | **Modo:** BORRADOR (sin envíos reales)
