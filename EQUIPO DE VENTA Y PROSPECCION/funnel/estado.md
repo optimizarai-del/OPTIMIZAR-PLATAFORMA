@@ -48,6 +48,7 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 - [2026-06-13] Corrida borrador expandida a Mendoza + Tucumán (NOA). 2 emails personales verificados (Torre-Pulisich, Farina). Descubierto: Xubio lista implementadores en Mendoza con contactos directos — fuente valiosa para próximas corridas.
 
 ## Decisiones tomadas (continuación)
+- [2026-12-27] Corrida 197: cambio a PyMEs de servicios técnicos (ingeniería/RRHH). Lote parcial 4/5, 4/4 con email, 4/4 cargados (200). Método: WebSearch de notas (Infonegocios) + WebFetch de web propia. Entorno bloquea varios dominios.
 - [2026-12-26] Corrida 196: jurídicos Resistencia/Neuquén/Tucumán/Mendoza. Lote parcial 1/5 (Pirota & Asoc., res01-001), cargado (200). GRB Legal duplicado descartado. Directorios provinciales agotados: cambiar de rubro/fuente. Ver reportes/2026-12-26.md.
 - [2026-12-25] Corrida 195: jurídicos Santa Fe Capital/Mar del Plata/Paraná. Lote parcial 4/5, 4/4 con email, 4/4 cargados (200). 0 duplicados. Ver reportes/2026-12-25.md.
 - [2026-12-24] Corrida 194: jurídicos Salta Capital (sal01). Lote parcial 3/5 (poca web propia con email), 3/3 con email, 3/3 cargados (200). 0 duplicados. Ver reportes/2026-12-24.md.
@@ -531,6 +532,12 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 - [2026-07-19] **ALERTA TIMING CRÍTICA (8 días):** el vencimiento RG ARCA 5851/2026 (27/07/2026) está a **8 días**. Con 195 leads en Contactos (≥165 con email válido), urgencia máxima para activar `OUTREACH_ENABLED=true`. Warm-up express de 2 días + envío escalonado es la única ventana viable restante.
 
 ## Última corrida
+**Fecha:** 2026-12-27 | **Corrida:** 197 | **Modo:** BORRADOR (sin envíos reales)
+**Segmento:** PyMEs de servicios técnicos (ingeniería Córdoba, consultora RRHH) — cambio de rubro
+**Cupo usado:** 4 leads (lote parcial) | **Emails:** 4/4 | **Cargados a Contactos:** 4/4 × HTTP 200 (ing01-001..004, sufijo -20261227)
+**Leads:** DSPI, Depro, Cuben, MB Consultora. Dedupe: 0. Ver reportes/2026-12-27.md.
+
+## Corrida anterior (196)
 **Fecha:** 2026-12-25 | **Corrida:** 195 | **Modo:** BORRADOR (sin envíos reales)
 **Segmento:** Estudios jurídicos Santa Fe Capital (x2), Mar del Plata, Paraná
 **Cupo usado:** 4 leads (lote parcial) | **Emails:** 4/4 | **Cargados a Contactos:** 4/4 × HTTP 200 (sfe01-001, sfe01-002, mdp01-001, par01-001, sufijo -20261225)
