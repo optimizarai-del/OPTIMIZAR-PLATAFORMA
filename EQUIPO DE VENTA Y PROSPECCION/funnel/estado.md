@@ -48,6 +48,7 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 - [2026-06-13] Corrida borrador expandida a Mendoza + Tucumán (NOA). 2 emails personales verificados (Torre-Pulisich, Farina). Descubierto: Xubio lista implementadores en Mendoza con contactos directos — fuente valiosa para próximas corridas.
 
 ## Decisiones tomadas (continuación)
+- [2026-12-29] Corrida 199: agrimensura + estudios de arquitectura. Lote 5/5, 2/5 con email (NQN Survey, QMS), 5/5 cargados (200). Higiene y seguridad sin emails verificables. Ver reportes/2026-12-29.md.
 - [2026-12-28] Corrida 198: administradoras de consorcios + consultoras PyME. Lote parcial 4/5, 1/4 con email (GMC Neuquén), 4/4 cargados (200). GC Consultora descartada por duplicado. Emails de fichas Perfil ofuscados; entorno bloquea dominios. Ver reportes/2026-12-28.md.
 - [2026-12-27] Corrida 197: cambio a PyMEs de servicios técnicos (ingeniería/RRHH). Lote parcial 4/5, 4/4 con email, 4/4 cargados (200). Método: WebSearch de notas (Infonegocios) + WebFetch de web propia. Entorno bloquea varios dominios.
 - [2026-12-26] Corrida 196: jurídicos Resistencia/Neuquén/Tucumán/Mendoza. Lote parcial 1/5 (Pirota & Asoc., res01-001), cargado (200). GRB Legal duplicado descartado. Directorios provinciales agotados: cambiar de rubro/fuente. Ver reportes/2026-12-26.md.
