@@ -534,6 +534,12 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 - [2026-07-19] **ALERTA TIMING CRÍTICA (8 días):** el vencimiento RG ARCA 5851/2026 (27/07/2026) está a **8 días**. Con 195 leads en Contactos (≥165 con email válido), urgencia máxima para activar `OUTREACH_ENABLED=true`. Warm-up express de 2 días + envío escalonado es la única ventana viable restante.
 
 ## Última corrida
+**Fecha:** 2026-12-30 | **Corrida:** 200 | **Modo:** BORRADOR (sin envíos reales)
+**Segmento:** Estudios contables/jurídicos con notas patrocinadas (Perfil/Caras) y estudios online (CABA, Puerto Madryn)
+**Cupo usado:** 5 leads | **Emails:** 2/5 | **Cargados a Contactos:** 5/5 × HTTP 200 (adv01-001..005, sufijo -20261230)
+**Leads:** Contablix, Castellet Legal Partners, IB Estudio Contable, Estudio Scolaro, Estudio Álvarez y Asociados. Dedupe: Chiaramonte & Sánchez descartado. Ver reportes/2026-12-30.md.
+
+## Corrida anterior (199)
 **Fecha:** 2026-12-27 | **Corrida:** 197 | **Modo:** BORRADOR (sin envíos reales)
 **Segmento:** PyMEs de servicios técnicos (ingeniería Córdoba, consultora RRHH) — cambio de rubro
 **Cupo usado:** 4 leads (lote parcial) | **Emails:** 4/4 | **Cargados a Contactos:** 4/4 × HTTP 200 (ing01-001..004, sufijo -20261227)
