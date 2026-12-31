@@ -2379,3 +2379,6 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 **Cupo usado:** 5 leads (lote chico, primera corrida)
 **Leads encontrados:** 5 | **Descartados:** 1 (Lorenzo y Asociados — precaución La Pampa)
 **Archivos:** `borrador-2026-06-11.jsonl` / `reportes/2026-06-11.md`
+
+## Decisiones tomadas (continuación 2)
+- [2026-12-31] Corrida 201: comercio exterior/logística (com01). Lote parcial 4/5, 3/4 con email, 4/4 cargados (200). Escribanías/agencias/inmobiliarias sin emails verificables. Ver reportes/2026-12-31.md.
