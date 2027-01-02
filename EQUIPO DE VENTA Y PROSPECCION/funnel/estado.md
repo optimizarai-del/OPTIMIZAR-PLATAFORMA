@@ -534,10 +534,13 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 - [2026-07-19] **ALERTA TIMING CRÍTICA (8 días):** el vencimiento RG ARCA 5851/2026 (27/07/2026) está a **8 días**. Con 195 leads en Contactos (≥165 con email válido), urgencia máxima para activar `OUTREACH_ENABLED=true`. Warm-up express de 2 días + envío escalonado es la única ventana viable restante.
 
 ## Última corrida
-**Fecha:** 2027-01-01 | **Corrida:** 202 | **Modo:** BORRADOR (sin envíos reales)
-**Segmento:** Seguridad privada y limpieza/mantenimiento corporativo (PyMEs de servicios, CABA/Rosario/Córdoba)
-**Cupo usado:** 5 leads | **Emails:** 2/5 | **Cargados a Contactos:** 5/5 × HTTP 200 (seg01-001..005, sufijo -20270101)
-**Leads:** SSP Seguridad, Segrup, Nodhos, Mil Mopas, Grupo Bacar. Ver reportes/2027-01-01.md.
+**Fecha:** 2027-01-02 | **Corrida:** 203 | **Modo:** BORRADOR (sin envíos reales)
+**Segmento:** Agencias de marketing/publicidad/comunicación (directorio Argentina Creativa, Cancillería)
+**Cupo usado:** 5 leads | **Emails:** 5/5 | **Cargados a Contactos:** 5/5 × HTTP 200 (agm01-001..005, sufijo -20270102)
+**Leads:** Bordó, Red MC, Serrano Digital, Punto MKT, Almar Comunica. Ver reportes/2027-01-02.md.
+
+## Corrida anterior (202)
+**Fecha:** 2027-01-01 | **Segmento:** Seguridad privada y limpieza | **Cargados:** 5/5 (200), 2/5 con email. Ver reportes/2027-01-01.md.
 
 ## Corrida anterior (201)
 **Fecha:** 2026-12-30 | **Corrida:** 200 | **Modo:** BORRADOR (sin envíos reales)
@@ -2387,5 +2390,6 @@ Nombre, empresa, rubro y un gancho de dolor por rubro.
 **Archivos:** `borrador-2026-06-11.jsonl` / `reportes/2026-06-11.md`
 
 ## Decisiones tomadas (continuación 2)
+- [2027-01-02] Corrida 203: agencias de marketing/comunicación vía directorio Argentina Creativa (fichas con email). Lote 5/5, 5/5 con email, 5/5 cargados (200). Fuente con más páginas sin explotar. Ver reportes/2027-01-02.md.
 - [2027-01-01] Corrida 202: seguridad privada/limpieza (seg01). Lote 5/5, 2/5 con email (SSP, Segrup), 5/5 cargados (200). Ver reportes/2027-01-01.md.
 - [2026-12-31] Corrida 201: comercio exterior/logística (com01). Lote parcial 4/5, 3/4 con email, 4/4 cargados (200). Escribanías/agencias/inmobiliarias sin emails verificables. Ver reportes/2026-12-31.md.
